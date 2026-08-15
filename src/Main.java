@@ -21,7 +21,7 @@ public class Main {
         String[] fruits = new String[]{"apple", "banana", "orange"};
         System.out.println(Arrays.toString(fruits));
 
-        System.out.println("task 2");
+        System.out.println("Task 2");
         for (int i = 0; i < numbers.length; i++) {
             System.out.print(numbers[i]);
             if (i != numbers.length - 1) {
@@ -47,7 +47,6 @@ public class Main {
         System.out.println();
 
         System.out.println("Task 3");
-
         for (int i = numbers.length - 1; i >= 0; i--) {
             System.out.print(numbers[i]);
             if (i != 0) {
@@ -73,13 +72,11 @@ public class Main {
         System.out.println();
 
         System.out.println("Task 4");
-
         for (int i = 0; i < numbers.length; i++) {
-            if (numbers[i] % 2 != 0) { // если число нечетное
-                numbers[i] += 1;      // делаем его четным
+            if (numbers[i] % 2 != 0) {
+                numbers[i] += 1;
             }
         }
-
         for (int i = 0; i < numbers.length; i++) {
             System.out.print(numbers[i]);
             if (i != numbers.length - 1) {
